@@ -1,0 +1,20 @@
+{
+  "all": true,
+  "include": [
+    "src/*.js"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/*.spec.js",
+    "src/index.js"
+  ],
+  "branches": 100,
+  "functions": 100,
+  "lines": 100,
+  "statements": 100,
+  "checkCoverage": true,
+  "reporter": [
+    "html",
+    "text"
+  ]
+}
